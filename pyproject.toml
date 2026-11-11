@@ -1,0 +1,17 @@
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "word-search-gen"
+version = "0.1.0"
+description = "Word search board generation for Mindtraining"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Mind-Training/word-search-gen"
+
+[tool.poetry]
+packages = [{ include = "word_search_gen", from = "src" }]
